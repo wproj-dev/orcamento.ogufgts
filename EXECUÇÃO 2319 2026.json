@@ -72,7 +72,7 @@
         "Unnamed: 5":null
     },
     {
-        "EXECUÇÃO 2319 2026":"Mês Lançamento: NOV\/2026",
+        "EXECUÇÃO 2319 2026":"Mês Lançamento: DEZ\/2026",
         "Unnamed: 1":null,
         "Unnamed: 2":null,
         "Unnamed: 3":null,
@@ -146,34 +146,34 @@
     {
         "EXECUÇÃO 2319 2026":"00T1",
         "Unnamed: 1":"6",
-        "Unnamed: 2":64382751,
+        "Unnamed: 2":63932750,
         "Unnamed: 3":null,
-        "Unnamed: 4":1250004,
+        "Unnamed: 4":800003,
         "Unnamed: 5":63132747
     },
     {
         "EXECUÇÃO 2319 2026":"00T1",
         "Unnamed: 1":"7",
-        "Unnamed: 2":256367542,
+        "Unnamed: 2":253930429,
         "Unnamed: 3":null,
-        "Unnamed: 4":75832597,
+        "Unnamed: 4":73395484,
         "Unnamed: 5":180534945
     },
     {
         "EXECUÇÃO 2319 2026":"00T1",
         "Unnamed: 1":"8",
         "Unnamed: 2":1250000000,
-        "Unnamed: 3":261027139.5,
+        "Unnamed: 3":249370068.1599999964,
         "Unnamed: 4":16923322,
-        "Unnamed: 5":972049538.5
+        "Unnamed: 5":983706609.8400000334
     },
     {
         "EXECUÇÃO 2319 2026":"00T3",
         "Unnamed: 1":"3",
         "Unnamed: 2":690009410,
-        "Unnamed: 3":11483270.1699999999,
-        "Unnamed: 4":null,
-        "Unnamed: 5":678526139.8300000429
+        "Unnamed: 3":1,
+        "Unnamed: 4":1499,
+        "Unnamed: 5":690007910
     },
     {
         "EXECUÇÃO 2319 2026":"2D49",
@@ -187,8 +187,8 @@
         "EXECUÇÃO 2319 2026":"2D49",
         "Unnamed: 1":"3",
         "Unnamed: 2":5000000,
-        "Unnamed: 3":5000000,
+        "Unnamed: 3":null,
         "Unnamed: 4":null,
-        "Unnamed: 5":null
+        "Unnamed: 5":5000000
     }
 ]
